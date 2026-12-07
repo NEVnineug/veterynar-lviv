@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://veterynar-lviv.com.ua/sitemap.xml
