@@ -89,7 +89,70 @@
   <div class="mnav__cta"><a class="btn btn--lg btn--block" href="/contacts/#booking" data-book>Записатися на прийом<svg class="ico ico--arrow " aria-hidden="true"><use href="#i-arrow"/></svg><span class="spinner"></span></a></div>
 </div>
 <main id="main">
-<section class="sec notfound"><div class="wrap" style="display:grid;gap:1.2rem;justify-items:center"><b>404</b><h1 style="font-size:var(--fs-h2)">Схоже, ця сторінка загубилась</h1><p class="lead">Але ми точно знаємо, де знайти допомогу для вашого улюбленця.</p><div style="display:flex;gap:.7rem;flex-wrap:wrap;justify-content:center"><a class="btn" href="/">На головну<svg class="ico ico--arrow " aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="btn btn--ghost" href="/contacts/">Контакти клінік</a></div></div></section>
+<style>.vs404{position:relative;overflow:hidden;padding-block:clamp(2.5rem,1.5rem + 4vw,5.5rem) clamp(3.5rem,2rem + 5vw,7rem)}.vs404__grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(2rem,5vw,5rem);align-items:center}.vs404__text{display:grid;justify-items:start;gap:1.15rem}.vs404 h1{font-size:var(--fs-h1)}.vs404 h1 em{font-style:normal;color:var(--olive-600)}.vs404 .lead{max-width:44ch}.vs404__cta{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:.3rem}.vs404__label{font:600 .76rem/1 var(--f-body);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2);margin-top:1.1rem}.vs404__links{display:flex;flex-wrap:wrap;gap:.5rem}.vs404__links .btn{min-height:44px}.vs404__art{position:relative;width:100%;max-width:600px;justify-self:center}.vs404__arch{position:relative;border-radius:var(--arch);background:linear-gradient(180deg,var(--sage) 0%,var(--olive-100) 100%);box-shadow:var(--shadow);overflow:hidden;padding-top:0}.vs404__arch svg{display:block;width:100%;height:auto}.vs404__ring{animation:vs404Hop 2.6s var(--ease) infinite;transform-box:fill-box;transform-origin:50% 100%}.vs404__tail{transform-origin:72px 312px;animation:vs404Wag .45s ease-in-out infinite alternate}.vs404__sniff path{opacity:0;animation:vs404Sniff 1.6s ease-out infinite}.vs404__sniff path:nth-child(2){animation-delay:.25s}.vs404__paws use{opacity:0;animation:vs404Paw 4.8s ease-in-out infinite}.vs404__paws use:nth-child(2){animation-delay:.4s}.vs404__paws use:nth-child(3){animation-delay:.8s}.vs404__paws use:nth-child(4){animation-delay:1.2s}.vs404__paws use:nth-child(5){animation-delay:1.6s}.vs404__think{transform-box:fill-box;transform-origin:0 100%;animation:vs404Think 3s ease-in-out infinite}.vs404__head{transform-origin:186px 318px;animation:vs404Nod 1.6s ease-in-out infinite}.vs404__clinics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem 1.5rem;margin-top:.4rem;padding:1rem 1.2rem;border-radius:var(--r);background:#fff;border:1px solid var(--line);box-shadow:var(--shadow-sm);font-size:.9rem;width:100%;max-width:540px}.vs404__clinics p{grid-column:1/-1;display:flex;align-items:center;gap:.5rem;font-weight:600;color:var(--ink)}.vs404__clinics p .ico{color:var(--olive-600)}.vs404__clinics a{display:grid;text-decoration:none;color:var(--ink-2);line-height:1.35}.vs404__clinics a b{color:var(--ink);font-weight:600;white-space:nowrap}.vs404__clinics a:hover b{color:var(--olive-600)}@keyframes vs404Hop{0%,55%,100%{transform:translateY(0)}70%{transform:translateY(-14px) rotate(-4deg)}85%{transform:translateY(0) scale(1.03,.97)}}@keyframes vs404Wag{from{transform:rotate(-12deg)}to{transform:rotate(14deg)}}@keyframes vs404Sniff{0%{opacity:0;transform:translate(0,0)}30%{opacity:.8}100%{opacity:0;transform:translate(8px,-6px)}}@keyframes vs404Paw{0%,8%{opacity:0}20%,70%{opacity:.75}90%,100%{opacity:0}}@keyframes vs404Think{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}@keyframes vs404Nod{0%,100%{transform:rotate(0)}50%{transform:rotate(3deg)}}@media (max-width:900px){.vs404__grid{grid-template-columns:1fr}.vs404__art{order:-1;max-width:460px}}@media (max-width:560px){.vs404__cta .btn{flex:1 1 100%}.vs404__clinics{grid-template-columns:1fr}}@media (prefers-reduced-motion:reduce){.vs404 *{animation:none!important}.vs404__paws use{opacity:.75}}</style>
+<section class="vs404" aria-labelledby="vs404-t"><div class="wrap vs404__grid">
+  <div class="vs404__text">
+    <span class="eyebrow">Помилка 404</span>
+    <h1 id="vs404-t">Ми взяли слід, але <em>сторінки тут немає</em></h1>
+    <p class="lead">Обнюхали кожен куточок сайту — за цією адресою нічого не знайшлося. Можливо, посилання застаріло або в адресі є помилка. А от допомога для вашого улюбленця завжди на місці.</p>
+    <div class="vs404__cta"><a class="btn btn--lg" href="/">На головну<svg class="ico ico--arrow " aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="btn btn--lg btn--ghost" href="/contacts/" data-book data-source="404"><svg class="ico  " aria-hidden="true"><use href="#i-calendar"/></svg>Записатися на прийом</a></div>
+    <p class="vs404__label">Куди можна перейти</p>
+    <nav class="vs404__links" aria-label="Популярні розділи">
+      <a class="btn btn--sm btn--ghost" href="/services/">Послуги</a>
+      <a class="btn btn--sm btn--ghost" href="/services/vakcynatsiia/">Вакцинація</a>
+      <a class="btn btn--sm btn--ghost" href="/check-up/">Check-Up</a>
+      <a class="btn btn--sm btn--ghost" href="/nashi-spetsialisty/">Лікарі</a>
+      <a class="btn btn--sm btn--ghost" href="/online-konsultaciya/">Онлайн-консультація</a>
+      <a class="btn btn--sm btn--ghost" href="/information-for-owners/">Поради власникам</a>
+      <a class="btn btn--sm btn--ghost" href="/contacts/">Контакти</a>
+    </nav>
+    <div class="vs404__clinics"><p><svg class="ico  " aria-hidden="true"><use href="#i-phone"/></svg>Зателефонуйте в найближчу клініку</p><a href="tel:+380987172934"><b>+38 (098) 717-29-34</b><span>вул. Лікувальна, 7</span></a><a href="tel:+380971317435"><b>+38 (097) 131-74-35</b><span>вул. Героїв УПА, 51А</span></a><a href="tel:+380677438640"><b>+38 (067) 743-86-40</b><span>вул. Івана Рубчака, 21Б</span></a><a href="tel:+380971317428"><b>+38 (097) 131-74-28</b><span>просп. Червоної Калини, 64</span></a></div>
+  </div>
+  <div class="vs404__art"><div class="vs404__arch"><svg viewBox="0 30 640 410" aria-hidden="true" focusable="false">
+<defs>
+<symbol id="vs404Paw" viewBox="-8 -7 16 18" overflow="visible"><g fill="#6F7C59"><path d="M0 3.2c-3 0-5.6 2.4-5.6 4.6 0 1.8 1.6 2.4 3 2.1 1.2-.3 1.8-.6 2.6-.6s1.4.3 2.6.6c1.4.3 3-.3 3-2.1 0-2.2-2.6-4.6-5.6-4.6Z"/><ellipse cx="-5.4" cy="-.6" rx="1.8" ry="2.4"/><ellipse cx="-2" cy="-3.6" rx="1.8" ry="2.5"/><ellipse cx="2" cy="-3.6" rx="1.8" ry="2.5"/><ellipse cx="5.4" cy="-.6" rx="1.8" ry="2.4"/></g></symbol>
+<linearGradient id="vs404Fur" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D3AC7C"/><stop offset="1" stop-color="#BE945F"/></linearGradient>
+</defs>
+<circle cx="410" cy="236" r="150" fill="none" stroke="#6F7C59" stroke-opacity=".35" stroke-width="2" stroke-dasharray="10 12"/>
+<path d="M0 384 C120 372 240 380 330 378 S540 372 640 386 V440 H0Z" fill="#D5DCC6"/>
+<path d="M0 384 C120 372 240 380 330 378 S540 372 640 386" fill="none" stroke="#B7C29F" stroke-width="2"/>
+<g font-family="Podkova,Georgia,serif" font-weight="700" font-size="200" fill="#2F3B2F" text-anchor="middle"><text x="290" y="356">4</text><text x="530" y="356">4</text></g>
+<g class="vs404__ring">
+<ellipse cx="410" cy="282" rx="48" ry="64" fill="none" stroke="#40A030" stroke-width="30"/>
+<ellipse cx="410" cy="282" rx="48" ry="64" fill="none" stroke="#2E7D22" stroke-width="30" stroke-dasharray="10 22" stroke-opacity=".45"/>
+<ellipse cx="410" cy="282" rx="63" ry="79" fill="none" stroke="#2E7D22" stroke-width="1.5" stroke-opacity=".5"/>
+<path d="M376 240c6-12 16-19 26-21" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="5" stroke-linecap="round"/>
+</g>
+<ellipse cx="410" cy="378" rx="56" ry="6" fill="#2F3B2F" opacity=".12"/>
+<g class="vs404__think"><circle cx="212" cy="302" r="4" fill="#fff" stroke="#B7C29F" stroke-width="1.5"/><circle cx="202" cy="284" r="6.5" fill="#fff" stroke="#B7C29F" stroke-width="1.5"/><circle cx="182" cy="240" r="28" fill="#fff" stroke="#B7C29F" stroke-width="1.5"/><text x="182" y="256" text-anchor="middle" font-family="Podkova,Georgia,serif" font-weight="700" font-size="42" fill="#5E6B4B">?</text></g>
+<g class="vs404__paws"><use href="#vs404Paw" x="-8" y="-7" width="16" height="18" transform="translate(276 408) rotate(80) scale(1.1)"/><use href="#vs404Paw" x="-8" y="-7" width="16" height="18" transform="translate(318 398) rotate(100) scale(1.1)"/><use href="#vs404Paw" x="-8" y="-7" width="16" height="18" transform="translate(380 410) rotate(80) scale(1.1)"/><use href="#vs404Paw" x="-8" y="-7" width="16" height="18" transform="translate(436 400) rotate(100) scale(1.1)"/><use href="#vs404Paw" x="-8" y="-7" width="16" height="18" transform="translate(498 412) rotate(80) scale(1.1)"/></g>
+<g>
+<ellipse cx="128" cy="404" rx="92" ry="9" fill="#2F3B2F" opacity=".14"/>
+<g class="vs404__tail"><path d="M72 312 C58 300 50 284 52 266" fill="none" stroke="#BE945F" stroke-width="11" stroke-linecap="round"/><path d="M52 266c0-4 1-7 3-9" stroke="#F3E6D0" stroke-width="9" stroke-linecap="round"/></g>
+<rect x="82" y="336" width="16" height="66" rx="8" fill="#A97E4C"/>
+<rect x="150" y="336" width="16" height="66" rx="8" fill="#A97E4C"/>
+<ellipse cx="124" cy="328" rx="60" ry="32" fill="url(#vs404Fur)"/>
+<rect x="64" y="336" width="17" height="68" rx="8.5" fill="#BE945F"/>
+<rect x="170" y="340" width="17" height="64" rx="8.5" fill="#BE945F"/>
+<ellipse cx="72" cy="402" rx="12" ry="5" fill="#F3E6D0"/><ellipse cx="178" cy="402" rx="12" ry="5" fill="#F3E6D0"/>
+<path d="M100 312c14 10 40 12 58 4" fill="none" stroke="#A97E4C" stroke-width="3" stroke-linecap="round" opacity=".55"/>
+<g class="vs404__head">
+<path d="M160 304 C178 300 196 316 204 336 L186 352 C176 338 164 330 150 330Z" fill="#C79F6E"/>
+<path d="M170 338 L190 314" stroke="#40A030" stroke-width="8" stroke-linecap="round"/>
+<circle cx="184" cy="330" r="5" fill="#E8C35A" stroke="#B48F2E" stroke-width="1.2"/>
+<ellipse cx="214" cy="344" rx="32" ry="27" fill="url(#vs404Fur)"/>
+<path d="M226 350 C240 346 256 352 260 362 C263 371 256 377 246 377 C236 377 228 372 224 364Z" fill="#F3E6D0"/>
+<path d="M246 377c-4 2-8 2-12 0" fill="none" stroke="#C9A273" stroke-width="2" stroke-linecap="round"/>
+<ellipse cx="256" cy="366" rx="6.5" ry="5.5" fill="#2F3B2F"/>
+<circle cx="254.5" cy="364" r="1.6" fill="#fff" opacity=".7"/>
+<path d="M218 334 c3 3 8 3 11 0" fill="none" stroke="#2F3B2F" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M198 324 C184 328 176 352 184 372 C189 383 201 381 204 370 C208 352 208 332 198 324Z" fill="#8E6538"/>
+<path d="M212 322c4-3 10-4 14-2" fill="none" stroke="#A97E4C" stroke-width="2.4" stroke-linecap="round"/>
+<g class="vs404__sniff" fill="none" stroke="#6F7C59" stroke-width="2" stroke-linecap="round"><path d="M268 372c4-3 4-7 0-10"/><path d="M276 376c6-5 6-12 0-17"/></g>
+</g>
+</g>
+</svg></div></div>
+</div></section>
 </main>
 
 <footer class="footer">
